@@ -28,7 +28,7 @@
     "component-generator"
   ],
   "dependencies": {
-    "@inquirer/prompts": "^9.0.0",
+    "@inquirer/prompts": "^10.0.1",
     "ejs": "^7.0.2",
     "inflection": "^3.0.0"
   }
